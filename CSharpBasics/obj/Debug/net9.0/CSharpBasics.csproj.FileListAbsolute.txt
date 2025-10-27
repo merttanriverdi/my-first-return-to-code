@@ -1,0 +1,15 @@
+D:\Repos\my-first-return-to-code\CSharpBasics\bin\Debug\net9.0\CSharpBasics.exe
+D:\Repos\my-first-return-to-code\CSharpBasics\bin\Debug\net9.0\CSharpBasics.deps.json
+D:\Repos\my-first-return-to-code\CSharpBasics\bin\Debug\net9.0\CSharpBasics.runtimeconfig.json
+D:\Repos\my-first-return-to-code\CSharpBasics\bin\Debug\net9.0\CSharpBasics.dll
+D:\Repos\my-first-return-to-code\CSharpBasics\bin\Debug\net9.0\CSharpBasics.pdb
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\CSharpBasics.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\CSharpBasics.AssemblyInfoInputs.cache
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\CSharpBasics.AssemblyInfo.cs
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\CSharpBasics.csproj.CoreCompileInputs.cache
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\CSharpBasics.sourcelink.json
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\CSharpBasics.dll
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\refint\CSharpBasics.dll
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\CSharpBasics.pdb
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\CSharpBasics.genruntimeconfig.cache
+D:\Repos\my-first-return-to-code\CSharpBasics\obj\Debug\net9.0\ref\CSharpBasics.dll
